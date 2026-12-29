@@ -1,0 +1,10 @@
+{
+  "appId": "com.chronos.alarmclock",
+  "appName": "Clock",
+  "webDir": "www",
+  "plugins": {
+    "LocalNotifications": {
+      "iconColor": "#1a6dff"
+    }
+  }
+}
